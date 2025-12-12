@@ -111,7 +111,3 @@ streamlit run app/app.py
 - If you add or update `.txt` files, rerun `build_faiss_index.py` to rebuild the index.
 
 ---
-
-## GitHub
-
-Project Repository: [https://github.com/WakeUpSidd/Punjabi-AgroBot](https://github.com/WakeUpSidd/Punjabi-AgroBot)
